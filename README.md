@@ -12,6 +12,8 @@ Aplicație nativă de macOS, construită în SwiftUI. Fișierele sunt mutate în
 
 Toate versiunile și manualele: [Releases](https://github.com/seotoolpro/cleanmacos/releases)
 
+📖 Prezentare completă, ghid și noutăți: **[CleanMacOS pe seotoolpro.ro](https://www.seotoolpro.ro/p/cleanmacos.html)**
+
 ## 🎬 Video CleanMacOS
 
 [![CleanMacOS: tutorial video pe YouTube](https://img.youtube.com/vi/bgzqq8Gl4n4/maxresdefault.jpg)](https://youtu.be/bgzqq8Gl4n4)
@@ -54,4 +56,4 @@ Pentru rezultate complete, acordă **Full Disk Access** din **System Settings �
 
 ---
 
-Autor: Marius Surdu · [seotoolpro.ro](https://seotoolpro.ro) · [TikTok @seotoolpro.ro](https://www.tiktok.com/@seotoolpro.ro)
+Autor: Marius Surdu · [seotoolpro.ro](https://www.seotoolpro.ro/) · [TikTok @seotoolpro.ro](https://www.tiktok.com/@seotoolpro.ro)
